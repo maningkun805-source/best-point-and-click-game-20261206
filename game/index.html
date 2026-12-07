@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Last Light of Gullrock — a point and click adventure</title>
+<link rel="stylesheet" href="./style.css">
+</head>
+<body>
+<div id="stage">
+  <canvas id="game" width="1280" height="720" aria-label="The Last Light of Gullrock: a point and click adventure. Click the lighthouse door, the gull's nest, the lamp, or the rowboat."></canvas>
+  <div id="objective">Light the lamp before the supply ship reaches the rocks.</div>
+  <div id="tooltip" hidden></div>
+  <div id="dialogue" hidden>
+    <div id="speaker"></div>
+    <div id="line"></div>
+    <div id="continue">click to continue &#9656;</div>
+  </div>
+  <div id="inventory" aria-label="Inventory"></div>
+  <div id="ending" hidden>
+    <div id="ending-title">THE LIGHT IS LIT</div>
+    <div id="ending-text"></div>
+    <button id="again" type="button">Play again</button>
+  </div>
+  <div id="help">Click to walk &amp; use &middot; Tab cycles hotspots &middot; Enter uses &middot; 1&ndash;5 selects an item &middot; arrows walk</div>
+  <p id="status" role="status" aria-live="polite"></p>
+</div>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
